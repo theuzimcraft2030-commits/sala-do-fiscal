@@ -32,6 +32,6 @@ const PLANO = [
 {d:"2027-01-20",t:"Revisão do Plano Diretor e decretos",b:[[70,"Plano Diretor e decretos","Zonas, parcelamento, grupos de uso, penalidades e prazos."],[35,"Informática","Questões mistas."]],q:[["pd"],["d1830"],["d1837"],["inf"]]},
 {d:"2027-01-21",t:"Revisão federal e ambiental",b:[[70,"Leis federais e ambientais","Só pelos cartões: 10.257, 6.766, 6.938, 9.605 e 3.789."],[35,"Contagem","Resumo do Atlas e atualidades."]],q:[["ec"],["l6766"],["pnma"],["l9605"],["l3789"],["mun"]]},
 {d:"2027-01-22",t:"Simulado 3",b:[[120,"Simulado","45 questões em 90 minutos e 30 de correção. Acerte o ritmo."]],q:[],sim:1},
-{d:"2027-01-23",t:"Véspera: dia leve",b:[[60,"Revisão","Cartões vencidos e caderno de erros."],[40,"Contagem","Resumo do Atlas."],[20,"Preparação","Separe documento, caneta e trajeto. Durma cedo."]],q:[]}
+{d:"2027-01-23",t:"Revisão geral do conteúdo",b:[[20,"Preparação","Separe documento, caneta e trajeto. Durma cedo."]],q:[],rev:1}
 ];
 const PROVA = "2027-01-24";
