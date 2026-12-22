@@ -48,5 +48,5 @@ window.Nuvem={dentro:()=>!!uid()&&!!ses,pendente:()=>{if(ses)p("sf-pend:"+ses.id
 ${L.telaBackup(true)}
 ${ses?.dono?`<h2>Convidar colega</h2><p>O código cria uma conta separada da sua. Vale uma vez, por 7 dias.</p>${convite?`<p class="codigo">${L.esc(convite)}</p><button class="sol" data-a="copiac">Copiar convite</button>`:`<button class="cl2" data-a="convida">Gerar convite</button>`}<label for="cu" class="mt">O colega esqueceu a senha? Digite o usuário dele<input id="cu" autocapitalize="none"></label><button class="cl2" data-a="convida" data-senha="1">Gerar código de nova senha</button>`:""}
 <h2>Trocar minha senha</h2><label for="ns">Nova senha<input id="ns" type="password" minlength="8" autocomplete="new-password"></label><button class="cl2" data-a="senha">Trocar senha</button></section>`};
-if("serviceWorker" in navigator&&location.protocol!="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&location.protocol!="file:"){const tinha=!!navigator.serviceWorker.controller;let nova=false;navigator.serviceWorker.register("sw.js").catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{if(tinha){nova=true;L&&L.aviso("Versão nova pronta. Ela abre na próxima tela.")}});addEventListener("hashchange",()=>{if(nova)location.reload()})}
 }
